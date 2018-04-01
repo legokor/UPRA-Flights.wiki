@@ -13,3 +13,6 @@
 
 ## APRS
 * altitude data should be added
+
+## On Board Temperature Measurement
+* re-calibration will be needed in both COM and OBC
