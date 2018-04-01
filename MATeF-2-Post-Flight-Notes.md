@@ -6,3 +6,10 @@
   * should be continued?
   * stop condition?
   * storage space issues
+
+## UHF Communication
+* GND HW configuration should be checked (weak signal processing)
+* consider better antenna for control radio (DVB-T + SDRSharp)
+
+## APRS
+* altitude data should be added
