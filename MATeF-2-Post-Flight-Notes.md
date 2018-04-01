@@ -1,5 +1,9 @@
 # Issues to consider
 
+## Integration
+* installation of empty SD-Card should be added 
+  * (in this flight we didn't format the card prior integration, but storage wasn't run out)
+
 ## On Board Data Log
 * initialization altitude should be changed to 0m
 * on board logging stops at landing mode
