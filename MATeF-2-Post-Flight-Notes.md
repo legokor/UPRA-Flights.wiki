@@ -17,6 +17,7 @@
 
 ## APRS
 * altitude data should be added
+* change SSID to 11 ( balloon and aircraft)
 
 ## On Board Temperature Measurement
 * re-calibration will be needed in both COM and OBC
