@@ -13,6 +13,8 @@
 
 ## UHF Communication
 * GND HW configuration should be checked (weak signal processing)
+  * RSSI Threshold should be adjusted
+  * MAX power output should be set and measured
 * consider better antenna for control radio (DVB-T + SDRSharp)
 
 ## APRS
