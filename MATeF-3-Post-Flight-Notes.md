@@ -9,6 +9,7 @@
 ## GND
 * placement was ideal, but unsuccessful tracking
 * Antenna should be retested and calibrated
+* another 6 element yagi antenna should be created for ground station
 
 ## Recovery
 * 3rd party GPS-GSM tracker worked
